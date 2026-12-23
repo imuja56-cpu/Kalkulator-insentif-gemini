@@ -1,0 +1,10 @@
+{
+  "name": "Kalkulator Insentif Store",
+  "short_name": "Insentif Store",
+  "description": "Aplikasi perhitungan insentif karyawan store berdasarkan jabatan, poin, dan hari kerja.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f766e",
+  "orientation": "portrait"
+}
